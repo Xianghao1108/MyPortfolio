@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seanghav's Portfolio</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+body {
+    font-family: 'Cambria', Tahoma, Geneva, Verdana, sans-serif;
+    background: radial-gradient(circle at 50% 10%, #fff0f5 0%, #e6e6fa 40%, #f0f8ff 80%);
+    color: #333;
+    overflow-x: hidden;
+}
+.nav-pill {
+    background-color: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+}
+
+.nav-link {
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: color 0.2s;
+}
+
+.nav-link.active {
+    color: #000;
+    font-weight: 700;
+}
+.avatar-img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+}
+.social-icons .btn {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+section {
+      padding: 80px 0;
+    }
+.social-icons .btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 .5rem 1rem rgba(0,0,0,.15)!important;
+}
+    </style>
+</head>
+
+<body>
+    <nav class="navbar fixed-top mt-4">
+        <div class="container-fluid justify-content-center">
+            <div class="nav-pill shadow-sm px-4 py-2 bg-white rounded-pill d-flex gap-4 align-items-center">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link text-muted">About</a>
+                <a href="#skills" class="nav-link text-muted">Skills</a>
+                <a href="#projects" class="nav-link text-muted">Projects</a>
+                <a href="#education" class="nav-link text-muted">Educations</a>
+                <a href="#contact" class="nav-link text-muted">Contact</a>
+            </div>
+        </div>
+    </nav>
+    <header id="home" class="hero-section d-flex flex-column justify-content-center align-items-center text-center min-vh-100">
+        <div class="container">
+            
+            <div class="mb-4">
+                <img src="https://png.pngtree.com/png-vector/20220223/ourlarge/pngtree-child-avatar-say-hi-png-image_4458754.png" alt="Avatar" class="avatar-img rounded-circle border border-4 border-white shadow-sm">
+            </div>
+
+            <h1 class="display-4 fw-bold mb-3">Hi, I am Seanghav</h1>
+
+            <p class="lead mb-4 fs-4">
+                <span class="fw-bold fst-italic">Full-stack Developer</span>, constantly fueling my passion for learning.
+                <br>
+                I'm always on the lookout for new things to try.
+            </p>
+
+            <div class="social-icons d-flex justify-content-center gap-3 mb-5">
+                <a href="#" class="btn btn-light rounded-circle shadow-sm p-2"><i class="bi bi-github fs-5"></i></a>
+                <a href="#" class="btn btn-light rounded-circle shadow-sm p-2"><i class="bi bi-linkedin fs-5"></i></a>
+                <a href="#" class="btn btn-light rounded-circle shadow-sm p-2"><i class="bi bi-twitter fs-5"></i></a>
+            </div>
+    </header>
+    <section id="about">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <h2 class="fw-bold mb-4">About Me</h2>
+                    <p>
+                        I am a passionate web developer who loves building clean and responsive websites.
+                        This portfolio is fully editable and built using HTML, CSS, Bootstrap and Javascript.
+                    </p>
+                </div>
+            <div class="col-lg-6 text-center mt-4 mt-lg-0">
+            <img src="/photo_2026-01-19_22-03-30.jpg" class="rounded-circle img-fluid" alt="Profile" height="300px", width="300px">
+            </div>
+        </div>
+    </div>
+    </section>
+    <section id="skills" class="bg-light">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">My Skills</h2>
+        <div class="row">
+        <div class="col-md-6 mb-4">
+            <h6>HTML</h6>
+        <div class="progress">
+            <div class="progress-bar bg-success" style="width: 90%"></div>
+        </div>
+        </div>
+            <div class="col-md-6 mb-4">
+                <h6>CSS</h6>
+            <div class="progress">
+            <div class="progress-bar bg-info" style="width: 85%"></div>
+        </div>
+        </div>
+            <div class="col-md-6 mb-4">
+                 <h6>Bootstrap</h6>
+            <div class="progress">
+            <div class="progress-bar bg-primary" style="width: 80%"></div>
+        </div>
+        </div>
+            <div class="col-md-6 mb-4">
+                <h6>JavaScript</h6>
+            <div class="progress">
+            <div class="progress-bar bg-warning" style="width: 70%"></div>
+            </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="projects" class="bg-light">
+    <div class="container">
+        <div class="text-center">
+            <h2 class="section-title">Projects</h2>
+        </div>
+        <div class="row g-4"> <div class="col-md-6">
+                <div class="card border-0 shadow-sm h-100">
+                    <img src="images/Zando website.png" class="card-img-top" alt="Project 1">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Zando websites</h5>
+                        <p class="card-text text-muted">A fully functional shopping platform built for customer to buy clothes online.</p>
+                    </div>
+                </div>
+        </div>
+            <div class="col-md-6">
+                <div class="card border-0 shadow-sm h-100">
+                    <img src="images/English website.png" class="card-img-top" alt="Project 2">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">English Test websites</h5>
+                        <p class="card-text text-muted">A productivity tool used to test English level, and improve English langauge.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+<section id="education" class="bg-light">
+    <div class="container">
+        <h2 class="section-title text-center">Educations</h2>
+        
+        <div class="row justify-content-center">
+            <div class="col-lg-9">
+                
+                <div class="card border-0 shadow-sm mb-4 overflow-hidden">
+                    <div class="card-body p-0">
+                        <div class="row g-0">
+                            <div class="col-md-2 bg-white d-flex rounded-circle align-items-center justify-content-center p-3 border-end">
+                                <img src="https://e7.pngegg.com/pngimages/199/395/png-clipart-royal-university-of-phnom-penh-royal-university-of-law-and-economics-institute-of-technology-of-cambodia-university-of-cambodia-phnom-emblem-university.png" alt="University Logo" class=" img-fluid" style="max-height: 80px; object-fit: contain;">
+                            </div>
+                            
+                            <div class="col-md-10 p-4">
+                                <div class="d-flex justify-content-between align-items-start mb-2">
+                                    <div>
+                                        <h2 class="fw-bold mb-1">Royal Univeristy of Phnom Penh</h2>
+                                        <h3 class="text-muted mb-0">Bachelor of Science in Computer Science</h3>
+                                    </div>
+                                    <span class="badge bg-primary rounded-pill">2024 - Present</span>
+                                </div>
+
+                                <div class="mb-3">
+                                    <span class="badge bg-light text-dark border me-1"><i class="bi bi-person-badge me-1"></i> Junior (Year 3)</span>
+                                    <span class="badge bg-light text-dark border me-1"><i class="bi bi-translate me-1"></i> English / Khmer</span>
+                                </div>
+
+                                <p class="text-secondary small mb-3">
+                                    Specializing in software development with a focus on desktop applications and networking infrastructure.
+                                </p>
+
+                                <div>
+                                    <p class="fw-bold fs-6 mb-2">Key Modules:</p>
+                                    <span class="badge bg-primary bg-opacity-75 me-1">Software Engineer</span>
+                                    <span class="badge bg-primary bg-opacity-75 me-1">Computer Network</span>
+                                    <span class="badge bg-primary bg-opacity-75 me-1">Web Development</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card border-0 shadow-sm mb-4 overflow-hidden">
+                    <div class="card-body p-0">
+                        <div class="row g-0">
+                            <div class="col-md-2 bg-white d-flex rounded-circle align-items-center justify-content-center p-3 border-end">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHJLFexGa0IXCQuz74oIRgEVSJgDunkHtS1w&s" alt="University Logo" class="img-fluid" style=" object-fit: contain;" height="200px" width="200px">
+                            </div>
+                            
+                            <div class="col-md-10 p-4">
+                                <div class="d-flex justify-content-between align-items-start mb-2">
+                                    <div>
+                                        <h2 class="fw-bold mb-1">Institute of Foreign Languages</h2>
+                                        <h4 class="text-muted mb-0">Bachelor of Education in English</h4>
+                                    </div>
+                                    <span class="badge bg-success rounded-pill">2025 - Present</span>
+                                </div>
+
+                                <div class="mb-3">
+                                    <span class="badge bg-light text-dark border me-1"><i class="bi bi-person-badge me-1"></i> Sophomore (Year 2)</span>
+                                    <span class="badge bg-light text-dark border me-1"><i class="bi bi-award me-1"></i> English</span>
+                                </div>
+
+                                <p class="text-secondary small mb-3">
+                                    Building a strong scientific foundation while advancing proficiency in technical English communication.
+                                </p>
+
+                                <div>
+                                    <p class="fw-bold fs-6 mb-2">Key Modules:</p>
+                                    <span class="badge bg-success bg-opacity-75 me-1">Global Studies</span>
+                                    <span class="badge bg-success bg-opacity-75 me-1">Academic Writing</span>
+                                    <span class="badge bg-success bg-opacity-75 me-1">Liturature Studies</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+<section id="contact" class="bg-white">
+    <div class="container">
+        <h2 class="section-title text-center">Contact Me</h2>
+        
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <form id="contactForm" class="p-4 border rounded shadow-sm bg-light">
+                    
+                    <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+
+                    <div class="mb-3">
+                        <label class="form-label">Name</label>
+                        <input type="text" placeholder="Enter your name" class="form-control" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Email</label>
+                        <input type="email" placeholder="Enter your email" class="form-control" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Message</label>
+                        <textarea name="message" placeholder="Enter messages here" class="form-control" rows="5" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100">Submit Form</button>
+                    
+                </form>
+                </div>
+        </div>
+    </div>
+</section>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+<script>
+    var form = document.getElementById('contactForm');
+    form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        var data = new FormData(form);
+        fetch('https://api.web3forms.com/submit', {
+            method: 'POST',
+            body: data
+        })
+        .then(function(response) {
+            if (response.ok) {
+                alert("Success! Your message has been sent.");
+            } else {
+                alert("Something went wrong. Please try again.");
+            }
+        })
+        .catch(function(error) {
+            alert("Error: Please check your internet connection.");
+        });
+
+    });
+</script>
+</html>

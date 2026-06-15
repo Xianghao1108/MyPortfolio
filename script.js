@@ -184,52 +184,57 @@ document.addEventListener('DOMContentLoaded', () => {
         form.addEventListener('submit', (e) => {
             e.preventDefault();
             
-            // Show loading state
-            const submitBtn = form.querySelector('button[type="submit"]');
-            const originalBtnText = submitBtn.innerHTML;
-            submitBtn.disabled = true;
-            submitBtn.innerHTML = `<span class="spinner-border spinner-border-sm me-2" role="status" aria-hidden="true"></span>Sending...`;
+            // CONFIGURATION: Set this to your actual Gmail address!
+            const developerEmail = 'seanghavtoun@gmail.com';
             
-            // Hide previous alerts
-            alertBanner.className = 'custom-alert';
-            alertBanner.style.display = 'none';
-
-            const formData = new FormData(form);
+            // Get form values
+            const name = document.getElementById('formName').value;
+            const email = document.getElementById('formEmail').value;
+            const message = document.getElementById('formMessage').value;
             
-            fetch('https://api.web3forms.com/submit', {
-                method: 'POST',
-                body: formData
-            })
-            .then(async (response) => {
-                let json = await response.json();
-                if (response.status == 200) {
-                    alertBanner.className = 'custom-alert success';
-                    alertBanner.innerHTML = `<i class="bi bi-check-circle-fill fs-5"></i> <span>Success! Your message has been sent.</span>`;
-                    alertBanner.style.display = 'flex';
-                    form.reset();
-                } else {
-                    console.log(response);
-                    alertBanner.className = 'custom-alert error';
-                    alertBanner.innerHTML = `<i class="bi bi-exclamation-triangle-fill fs-5"></i> <span>${json.message || "Something went wrong. Please try again."}</span>`;
-                    alertBanner.style.display = 'flex';
-                }
-            })
-            .catch((error) => {
-                console.error(error);
-                alertBanner.className = 'custom-alert error';
-                alertBanner.innerHTML = `<i class="bi bi-wifi-off fs-5"></i> <span>Network error. Please check your connection.</span>`;
-                alertBanner.style.display = 'flex';
-            })
-            .then(() => {
-                // Restore button state
-                submitBtn.disabled = false;
-                submitBtn.innerHTML = originalBtnText;
-                
-                // Auto hide alert after 8 seconds
-                setTimeout(() => {
-                    alertBanner.style.display = 'none';
-                }, 8000);
-            });
+            // Construct subject and body for Gmail compose window
+            const subject = encodeURIComponent(`Portfolio Contact from: ${name}`);
+            const body = encodeURIComponent(
+                `Hello,\n\nYou have received a new contact submission from your portfolio website:\n\n` +
+                `Name: ${name}\n` +
+                `Email: ${email}\n\n` +
+                `Message:\n${message}\n\n` +
+                `---\nSent via Portfolio Contact Form`
+            );
+            
+            // Show custom alert banner to notify the user
+            alertBanner.className = 'custom-alert success';
+            alertBanner.innerHTML = `<i class="bi bi-envelope-open-fill fs-5"></i> <span>Opening Gmail compose in a new tab...</span>`;
+            alertBanner.style.display = 'flex';
+            
+            // Build direct Gmail Compose web link
+            const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${developerEmail}&su=${subject}&body=${body}`;
+            
+            // Open the prefilled email compose page
+            window.open(gmailUrl, '_blank');
+            
+            // Reset form input fields
+            form.reset();
+            
+            // Auto hide the success banner after 6 seconds
+            setTimeout(() => {
+                alertBanner.style.display = 'none';
+            }, 6000);
         });
     }
 });
+
+// ----------------------------------------------------
+// PWA Service Worker Registration
+// ----------------------------------------------------
+if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js')
+            .then((registration) => {
+                console.log('ServiceWorker registration successful with scope: ', registration.scope);
+            })
+            .catch((err) => {
+                console.error('ServiceWorker registration failed: ', err);
+            });
+    });
+}

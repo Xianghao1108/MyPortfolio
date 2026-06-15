@@ -1,0 +1,24 @@
+{
+  "name": "Seanghav | Developer Portfolio",
+  "short_name": "Seanghav Portfolio",
+  "description": "Welcome to my professional portfolio. I am Seanghav, a Full-stack Developer and Computer Science student.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#030611",
+  "theme_color": "#4f46e5",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "images/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "images/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

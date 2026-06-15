@@ -12,6 +12,13 @@
     
     <!-- Custom CSS -->
     <link rel="stylesheet" href="style.css">
+
+    <!-- PWA Settings -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#4f46e5">
+    <link rel="apple-touch-icon" href="images/icon-192x192.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
 </head>
 
 <body>
@@ -58,7 +65,7 @@
         <div class="container">
             <div class="mb-4">
                 <div class="avatar-container">
-                    <img src="images/mypic.jpg" alt="Seanghav's Avatar" class="avatar-img-custom rounded-circle shadow-sm" onerror="this.onerror=null; this.src='https://png.pngtree.com/png-vector/20220223/ourlarge/pngtree-child-avatar-say-hi-png-image_4458754.png';">
+                    <img src="images/avatar.png" alt="Seanghav's Avatar" class="avatar-img-custom rounded-circle shadow-sm" onerror="this.onerror=null; this.src='https://png.pngtree.com/png-vector/20220223/ourlarge/pngtree-child-avatar-say-hi-png-image_4458754.png';">
                 </div>
             </div>
 
@@ -85,7 +92,7 @@
     <!-- About Section -->
     <section id="about">
         <div class="container">
-            <div class="row justify-content-center align-items-center g-5">
+            <div class="row justify-content-center align-items-center g-4 g-lg-5">
                 <div class="col-lg-6 text-center text-lg-start">
                     <h2 class="section-title-left fw-bold font-heading">About Me</h2>
                     <p class="about-text mt-3">
@@ -102,7 +109,7 @@
                 </div>
                 <div class="col-lg-5 text-center">
                     <div class="profile-image-wrap mx-auto" style="max-width: 330px;">
-                        <img src="images/mypic.jpg" class="img-fluid" alt="Profile of Seanghav" style="width: 100%; height: 350px; object-fit: cover;">
+                        <img src="images/avatar.png" class="img-fluid" alt="Profile of Seanghav" style="width: 100%; height: 350px; object-fit: cover;">
                     </div>
                 </div>
             </div>
@@ -110,7 +117,7 @@
     </section>
 
     <!-- Skills Section -->
-    <section id="skills" class="bg-light bg-opacity-10">
+    <section id="skills" class="section-bg-alt">
         <div class="container">
             <div class="text-center mb-5">
                 <h2 class="section-title fw-bold font-heading">My Skills</h2>
@@ -174,7 +181,7 @@
             <div class="text-center mb-5">
                 <h2 class="section-title fw-bold font-heading">Projects</h2>
             </div>
-            <div class="row g-5 justify-content-center"> 
+            <div class="row g-4 g-lg-5 justify-content-center"> 
                 <!-- Project 1 -->
                 <div class="col-md-6 col-lg-5">
                     <div class="project-card">
@@ -216,7 +223,7 @@
     </section>
 
     <!-- Education Section -->
-    <section id="education" class="bg-light bg-opacity-10">
+    <section id="education" class="section-bg-alt">
         <div class="container">
             <div class="text-center mb-5">
                 <h2 class="section-title fw-bold font-heading">Education</h2>
@@ -299,9 +306,6 @@
                 <div class="col-md-8 col-lg-6">
                     <div class="contact-form-card">
                         <form id="contactForm">
-                            <!-- Web3Forms Access Key -->
-                            <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
-
                             <div class="form-group-custom">
                                 <label class="form-label-custom" for="formName">Name</label>
                                 <input type="text" id="formName" name="name" placeholder="Enter your name" class="form-control-custom" required>

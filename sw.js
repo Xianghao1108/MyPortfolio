@@ -1,4 +1,4 @@
-const CACHE_NAME = 'portfolio-cache-v2';
+const CACHE_NAME = 'portfolio-cache-v3';
 
 // Core assets to cache on service worker installation
 const ASSETS_TO_CACHE = [
@@ -8,7 +8,6 @@ const ASSETS_TO_CACHE = [
   'script.js',
   'images/icon-192x192.png',
   'images/icon-512x512.png',
-  'images/avatar.png',
   'images/mypic.jpg'
 ];
 
